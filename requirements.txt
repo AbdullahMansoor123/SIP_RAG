@@ -1,0 +1,17 @@
+pypdf
+ollama
+faiss-cpu
+numpy
+pydantic
+pytest
+python-dateutil
+phonenumbers
+transformers
+sentence-transformers
+torch
+langchain
+langchain-community
+langchain-core
+fastapi
+uvicorn[standard]
+langchain_text_splitters
